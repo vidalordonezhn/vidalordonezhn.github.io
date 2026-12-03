@@ -1,65 +1,122 @@
+:root {
+    --bg: #44858A;
+    --text: #ffffff;
+    --card: #ffffff;
+    --card-hover: #a7ffa1;
+    --link: #024893;
+    --icon: #6495ed;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #1d4a52;
+}
 
 body {
-    background: #44858A;
-    color: #fff;
-    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    /* Luz suave detrás de la foto + degradado verde azulado oscuro → claro */
+    background-image:
+        radial-gradient(circle at 50% 90px, rgba(167, 255, 161, 0.25) 0, rgba(167, 255, 161, 0) 220px),
+        linear-gradient(170deg, #163f47 0%, #2b6a70 50%, #44858A 100%);
+    background-repeat: no-repeat;
+    color: var(--text);
+    font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
     font-size: 15px;
     letter-spacing: 2px;
 }
 
-h2{
-    color: #024893;
-}
-
-.logo{
-    border-radius: 50%;
-    display: block;
-    height: auto;
+.profile {
+    max-width: 420px;
     margin: 0 auto;
-    margin-top: 10px;
-    max-width: 100px;
+    padding: 32px 20px 48px;
+    text-align: center;
 }
 
-.profile-name{
-    text-align: center;
-    padding: 30px;
-    font-size: 40px;
-    color: #FFF;
-}
-
-.links_item{
-    background: #ffffff;
-    text-align: center;
-    margin-top: 20px;
-    padding: 20px;
-    font-size: 20px;
-    border: 1px solid white;
-    border-width: 2px;
-    width: 290px;
+.avatar {
     display: block;
-    margin-left: auto;
-    margin-right: auto;
-    border-radius: 40px;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--text);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
 }
 
-.links_item-a{
-    text-decoration: none;
-    color: #024893;
-    transition: color 1s;
+.profile-name {
+    margin: 24px 0 28px;
+    font-size: clamp(28px, 7vw, 40px);
+    font-weight: 400;
+    letter-spacing: 1px;
 }
 
-.links_item:hover {
-    background: rgb(167, 255, 161);
+.links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 16px;
 }
-.bottom-text{
-    text-align: center;
-    margin-top: 40px;
+
+/* Toda la tarjeta es el enlace, no solo el texto */
+.link {
+    position: relative;
+    display: block;
+    padding: 18px 56px;
+    background: var(--card);
+    color: var(--link);
     font-size: 20px;
-    font-weight: bold;
+    text-decoration: none;
+    border-radius: 40px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.fab{
-    color: cornflowerblue;
-    float: right;
+.link:hover {
+    background: var(--card-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
 }
 
+.link:focus-visible {
+    outline: 3px solid var(--card-hover);
+    outline-offset: 3px;
+}
+
+.link-icon {
+    position: absolute;
+    top: 50%;
+    right: 24px;
+    transform: translateY(-50%);
+    color: var(--icon);
+    font-size: 24px;
+}
+
+.bottom-text {
+    margin: 40px 0 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .link {
+        transition: none;
+    }
+
+    .link:hover {
+        transform: none;
+    }
+}
+
+.link-icon-svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+}

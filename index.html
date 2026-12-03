@@ -4,34 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-    <title>Home | Jose Vidal Ordoñez</title>
-    <link rel="stylesheet" href="main.css">
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;900&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/8c861dabd5.js" crossorigin="anonymous"></script>
+    <title>Jose Vidal Ordoñez</title>
+    <meta name="description" content="Jose Vidal Ordoñez — encuéntrame en LinkedIn, Instagram y X.">
+    <meta name="theme-color" content="#44858A">
 
+    <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn, X, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jose Vidal Ordoñez">
+    <meta property="og:description" content="Encuéntrame en LinkedIn, Instagram y X.">
+    <meta property="og:url" content="https://vidalordonezhn.github.io/">
+    <meta property="og:image" content="https://vidalordonezhn.github.io/images/avatar3.jpg">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <script src="https://kit.fontawesome.com/8c861dabd5.js" crossorigin="anonymous" defer></script>
 </head>
 
 <body>
-    <img src="images/avatar2.jpg" alt="Logo" class="logo">
-    <div class="profile-name">Jose Vidal Ordoñez</div>
+    <main class="profile">
+        <img src="images/avatar3.jpg" alt="Foto de Jose Vidal Ordoñez" class="avatar" width="120" height="120">
+        <h1 class="profile-name">Jose Vidal Ordoñez</h1>
 
-    <div class="links">
-        <div class="links_item">
-            <a href="https://www.linkedin.com/in/vidalordonezhn/" class="links_item-a" target="_blank">Linkedin</a>
-            <i class="fab fa-linkedin"></i>
-        </div>
-        <div class="links_item">
-            <a href="https://www.instagram.com/vidalcode/" class="links_item-a" target="_blank">Instagram</a>
-            <i class="fab fa-instagram-square"></i>
-        </div>
-        <div class="links_item">
-            <a href="https://twitter.com/vidalcode" class="links_item-a" target="_blank">Twitter</a>
-            <i class="fab fa-twitter"></i>
-        </div>
-    </div>
-    <div class="bottom-text">Sígueme</div>
+        <ul class="links">
+            <li>
+                <a href="https://www.linkedin.com/in/vidalordonezhn/" class="link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin link-icon" aria-hidden="true"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/vidalcode/" class="link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram link-icon" aria-hidden="true"></i>
+                    <span>Instagram</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/vidalcode" class="link" target="_blank" rel="noopener noreferrer">
+                    <svg class="link-icon link-icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    <span>X</span>
+                </a>
+            </li>
+        </ul>
+
+        <p class="bottom-text">Sígueme</p>
+    </main>
 </body>
 
 </html>
